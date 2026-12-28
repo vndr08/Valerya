@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 304" fill="none">
+  <!-- 01: Primary Left Structural Beam (Valerya Blue) -->
+  <path fill="#0A2A5E" d="M21 26H120L203 157L152 233L21 26Z"/>
+  <!-- 02: Inner Precision Truss Wedge (Mineral Silver) -->
+  <path fill="#949AA1" d="M233 66H263L205 155L188 129L227 69C228.5 67 230.5 66 233 66Z"/>
+  <!-- 03: Lower Central Conduit (Mineral Silver) -->
+  <path fill="#949AA1" d="M221 158H238L170 261L161 247L221 158Z"/>
+  <!-- 04: Upper Cantilever & Wing (Oxide Red) -->
+  <path fill="#B63A1D" d="M306 26H398L372 66H297L238 157H221L306 26Z"/>
+  <!-- 05: Primary Right Grounding Column (Valerya Blue) -->
+  <path fill="#0A2A5E" d="M311 81H362L243 277H182L304 85C305.6 82.5 308.1 81 311 81Z"/>
+</svg>
